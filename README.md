@@ -8,7 +8,6 @@ You do not need Python or ML-Agents Python packages to run the trained AI.
 Git
 Unity Hub
 Unity 6.4(6000.4.6f1)
-
 Please use the same Unity version used to develop this project.
 
   Installation
