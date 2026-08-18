@@ -1,0 +1,73 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1781607184",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\mlagents-learn config/trainer_config.yaml --run-id=DodgeAgent_Run1 --force",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.1.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1781607984"
+    },
+    "total": 799.8821799000143,
+    "count": 1,
+    "self": 0.07823940005619079,
+    "children": {
+        "run_training.setup": {
+            "total": 0.17836399999214336,
+            "count": 1,
+            "self": 0.17836399999214336
+        },
+        "TrainerController.start_learning": {
+            "total": 799.625576499966,
+            "count": 1,
+            "self": 0.020833699963986874,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 20.100261899991892,
+                    "count": 1,
+                    "self": 20.100261899991892
+                },
+                "TrainerController.advance": {
+                    "total": 776.5936870999867,
+                    "count": 1,
+                    "self": 0.005617599992547184,
+                    "children": {
+                        "env_step": {
+                            "total": 776.5880694999942,
+                            "count": 1,
+                            "self": 776.5880571000162,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 1.2399978004395962e-05,
+                                    "count": 1,
+                                    "self": 1.2399978004395962e-05
+                                }
+                            }
+                        }
+                    }
+                },
+                "trainer_threads": {
+                    "total": 1.850002445280552e-05,
+                    "count": 1,
+                    "self": 1.850002445280552e-05
+                },
+                "TrainerController._save_models": {
+                    "total": 2.9107752999989316,
+                    "count": 1,
+                    "self": 0.01775540004018694,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 2.8930198999587446,
+                            "count": 1,
+                            "self": 2.8930198999587446
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

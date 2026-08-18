@@ -1,0 +1,47 @@
+{
+    "DodgeAgent": {
+        "checkpoints": [
+            {
+                "steps": 499942,
+                "file_path": "results\\BossAgent1\\DodgeAgent\\DodgeAgent-499942.onnx",
+                "reward": 7.066735620498657,
+                "creation_time": 1781859248.8014195,
+                "auxillary_file_paths": [
+                    "results\\BossAgent1\\DodgeAgent\\DodgeAgent-499942.pt"
+                ]
+            },
+            {
+                "steps": 718578,
+                "file_path": "results\\BossAgent1\\DodgeAgent\\DodgeAgent-718578.onnx",
+                "reward": 7.197263969065145,
+                "creation_time": 1781860110.190803,
+                "auxillary_file_paths": [
+                    "results\\BossAgent1\\DodgeAgent\\DodgeAgent-718578.pt"
+                ]
+            },
+            {
+                "steps": 913001,
+                "file_path": "results\\BossAgent1\\DodgeAgent\\DodgeAgent-913001.onnx",
+                "reward": 5.367393076656357,
+                "creation_time": 1781861512.6316357,
+                "auxillary_file_paths": [
+                    "results\\BossAgent1\\DodgeAgent\\DodgeAgent-913001.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 913001,
+            "file_path": "results\\BossAgent1\\DodgeAgent.onnx",
+            "reward": 5.367393076656357,
+            "creation_time": 1781861512.6316357,
+            "auxillary_file_paths": [
+                "results\\BossAgent1\\DodgeAgent\\DodgeAgent-913001.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.1.2+cu121"
+    }
+}
